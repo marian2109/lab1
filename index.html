@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Мар'ян Благий | Resume
+    </title>
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <!-- HERO -->
+
+    <header class="hero">
+
+        <div class="hero-content">
+
+            <p class="tag">
+                Junior Frontend Developer / Cybersecurity Student
+            </p>
+
+            <h1 id="main-title">
+                Мар'ян Благий
+            </h1>
+
+            <p class="hero-description">
+
+                Студент у сфері кібербезпеки, який розвивається у веб-розробці.
+                Працює з HTML, CSS, JavaScript та базовими API.
+
+            </p>
+
+            <div class="warning-box">
+
+                <strong>Увага:</strong>
+
+                усі наведені проєкти та досвід є навчальними і створені виключно для лабораторної роботи.
+
+            </div>
+
+            <button id="themeToggle">
+                Змінити тему
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- MAIN -->
+
+    <main class="layout">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <section class="sidebar-card">
+
+                <h2>Контакти</h2>
+
+                <p><strong>Email:</strong></p>
+                <p>marianblahyi@gmail.com</p>
+
+                <p><strong>Телефон:</strong></p>
+                <p>+380 XX XXX XX XX</p>
+
+                <p><strong>Місто:</strong></p>
+                <p>Львів</p>
+
+            </section>
+
+            <section class="sidebar-card">
+
+                <h2>Навички</h2>
+
+                <ul class="skills">
+
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>JavaScript</li>
+                    <li>Git</li>
+                    <li>REST API basics</li>
+                    <li>Responsive Design</li>
+
+                </ul>
+
+            </section>
+
+            <section class="sidebar-card">
+
+                <h2>Мови</h2>
+
+                <p>Українська — рідна</p>
+                <p>Англійська — Intermediate</p>
+
+            </section>
+
+        </aside>
+
+        <!-- CONTENT -->
+
+        <section class="content">
+
+            <section class="content-card">
+
+                <h2>Про мене</h2>
+
+                <p>
+
+                    Мотивований студент, який вивчає кібербезпеку та frontend-розробку.
+                    Має досвід у створенні навчальних веб-проєктів та роботі з API.
+
+                </p>
+
+            </section>
+
+            <!-- EDUCATION -->
+
+            <section class="content-card">
+
+                <h2>Освіта</h2>
+
+                <div class="timeline-item">
+
+                    <div class="timeline-date">
+                        2020 — дотепер
+                    </div>
+
+                    <div class="timeline-content">
+
+                        <h3>
+                            Національний університет "Львівська політехніка"
+                        </h3>
+
+                        <p>
+                            Спеціальність: Кібербезпека
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- EXPERIENCE -->
+
+            <section class="content-card">
+
+                <h2>Досвід та практична діяльність</h2>
+
+                <div class="timeline-item">
+
+                    <div class="timeline-date">
+                        2025
+                    </div>
+
+                    <div class="timeline-content">
+
+                        <h3>
+                            Junior Security & Web Assistant — CyberLab Studio
+                        </h3>
+
+                        <p>
+                            Участь у розробці навчальних веб-проєктів.
+                            Тестування форм, робота з HTML/CSS шаблонами,
+                            перевірка базових вразливостей у навчальних прикладах.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="timeline-item">
+
+                    <div class="timeline-date">
+                        2024
+                    </div>
+
+                    <div class="timeline-content">
+
+                        <h3>
+                            Junior Web Developer — NovaWeb Studio 
+                        </h3>
+
+                        <p>
+                            Розробка адаптивних веб-сторінок та лендингів, 
+                            підтримка та редизайн існуючих проєктів, 
+                            інтеграція форм та виконання базової оптимізації продуктивності.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="timeline-item">
+
+                    <div class="timeline-date">
+                        2023
+                    </div>
+
+                    <div class="timeline-content">
+
+                        <h3>
+                            Junior web developer — Freelance Projects
+                        </h3>
+
+                        <p>
+                            Створення простих веб-сайтів для друзів та знайомих.
+                            Використання HTML, CSS та базового JavaScript для реалізації функціоналу.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- COMMENTS -->
+
+            <section class="content-card">
+
+                <h2>Коментарі роботодавців</h2>
+
+                <div id="comments"></div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <h3>Інформація про браузер користувача</h3>
+
+            <div id="browserInfo"></div>
+
+        </div>
+
+    </footer>
+
+    <!-- MODAL -->
+
+    <div id="modal" class="modal">
+
+        <div class="modal-content">
+
+            <span id="closeModal" class="close-modal">×</span>
+
+            <form action="https://formspree.io/f/xaqkjkwk" method="POST">
+
+                <h2>Зворотний зв'язок</h2>
+
+                <input type="text" name="name" placeholder="Ім'я" required>
+
+                <input type="email" name="email" placeholder="Email" required>
+
+                <input type="tel" name="phone" placeholder="Телефон">
+
+                <textarea name="message" placeholder="Ваше повідомлення" rows="5"></textarea>
+
+                <button type="submit">Відправити</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
